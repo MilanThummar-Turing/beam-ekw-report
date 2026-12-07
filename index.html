@@ -389,7 +389,7 @@ print(&#x27;\nKerrick default interest 5/16-6/30&#x27;, round(bal*rate*46/360,2)
 </ul>
 <h2 id="method">How this was done</h2>
 <p>All 318 runs were taken from DataOS without changing anything there. Each run includes the result of every check, the LLM judge's reasons and the full record of what Beam did. The rewards quoted are the DataOS rewards.</p>
-<p>The failed checks were sorted into 11 types with the help of an LLM. I then checked 40 of them by hand. 2 were clearly wrong and 5 could be argued either way. The wrong ones were fixed, along with 2 more of the same kind. If failed checks are simply counted instead of weighted, the top three types still lead (22%, 27%, 19%). The shares are accurate to within a few points.</p>
+<p>The failed checks were sorted into 11 types from the LLM judge's reasons. I checked 40 of them by hand. 2 were clearly wrong and 5 could be argued either way. The wrong ones were fixed, along with 2 more of the same kind. If failed checks are simply counted instead of weighted, the top three types still lead (22%, 27%, 19%). The shares are accurate to within a few points.</p>
 <p>Each example was traced by reading the run record step by step. The steps shown are copied from it.</p>
 </main>
 <script>
